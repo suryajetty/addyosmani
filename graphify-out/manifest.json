@@ -1,0 +1,282 @@
+{
+  ".claude-plugin/marketplace.json": {
+    "mtime": 1775298994.1782293,
+    "ast_hash": "36b31dbdb3f9b1d8e9ddfbdac5122d81",
+    "semantic_hash": ""
+  },
+  ".claude-plugin/plugin.json": {
+    "mtime": 1775298994.1783047,
+    "ast_hash": "094e6c12563333d2a7e8719a4ebb4c6b",
+    "semantic_hash": ""
+  },
+  "hooks/hooks.json": {
+    "mtime": 1775298994.18036,
+    "ast_hash": "f0bb45e82c9248943b954f1b9adc6b14",
+    "semantic_hash": ""
+  },
+  "hooks/session-start.sh": {
+    "mtime": 1775298994.1804452,
+    "ast_hash": "617ad2173f0e1ca11cd7527ff8c3be7d",
+    "semantic_hash": ""
+  },
+  "hooks/simplify-ignore-test.sh": {
+    "mtime": 1775298994.1805873,
+    "ast_hash": "dd860bb5388952be3391000a57b0ffeb",
+    "semantic_hash": ""
+  },
+  "hooks/simplify-ignore.sh": {
+    "mtime": 1775298994.18072,
+    "ast_hash": "f945777d2d1f3aac6301c7332e59bc39",
+    "semantic_hash": ""
+  },
+  "skills/idea-refine/scripts/idea-refine.sh": {
+    "mtime": 1775298994.1839573,
+    "ast_hash": "7d09d06b836527b5261a27027b1d8548",
+    "semantic_hash": ""
+  },
+  ".claude/commands/build.md": {
+    "mtime": 1775298994.178459,
+    "ast_hash": "684951d35b2edea4a40a8c3965411856",
+    "semantic_hash": ""
+  },
+  ".claude/commands/code-simplify.md": {
+    "mtime": 1775298994.1785412,
+    "ast_hash": "503e3b0345b4a52f2ddaf100a5efd4d7",
+    "semantic_hash": ""
+  },
+  ".claude/commands/plan.md": {
+    "mtime": 1775298994.178624,
+    "ast_hash": "e3273439e2256c22dda785747ac2bbc4",
+    "semantic_hash": ""
+  },
+  ".claude/commands/review.md": {
+    "mtime": 1775298994.178693,
+    "ast_hash": "7f302e39a3e3ca080cd547a142a1dde8",
+    "semantic_hash": ""
+  },
+  ".claude/commands/ship.md": {
+    "mtime": 1775298994.178759,
+    "ast_hash": "e9c464cbe7a57f5b58f62673144cebe6",
+    "semantic_hash": ""
+  },
+  ".claude/commands/spec.md": {
+    "mtime": 1775298994.1788273,
+    "ast_hash": "6d9733427ba79fc7d428d16f0ab840a6",
+    "semantic_hash": ""
+  },
+  ".claude/commands/test.md": {
+    "mtime": 1775298994.1788986,
+    "ast_hash": "91f1cfda8d02772400b7a5bf65219446",
+    "semantic_hash": ""
+  },
+  ".github/workflows/test-plugin-install.yml": {
+    "mtime": 1775597353.1344929,
+    "ast_hash": "0e8cd6faa828603407dfdb11b7762a59",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1775298994.179039,
+    "ast_hash": "b854b93cc1c64a95d4bcd429f428db8c",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1775597353.1346142,
+    "ast_hash": "69cb033208908a01cdb964a737dc42d7",
+    "semantic_hash": ""
+  },
+  "CONTRIBUTING.md": {
+    "mtime": 1775298994.1791937,
+    "ast_hash": "0cf0689b44ccf1f04746b1eb0e8e9588",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1775597353.1408057,
+    "ast_hash": "e5094a8c0eb66ea1a719e7c346a398d1",
+    "semantic_hash": ""
+  },
+  "agents/code-reviewer.md": {
+    "mtime": 1775298994.1795382,
+    "ast_hash": "5cb55f302a562bf4f224120ab52b9e35",
+    "semantic_hash": ""
+  },
+  "agents/security-auditor.md": {
+    "mtime": 1775298994.179614,
+    "ast_hash": "d858010393ce12617a62366e5e937c94",
+    "semantic_hash": ""
+  },
+  "agents/test-engineer.md": {
+    "mtime": 1775298994.179683,
+    "ast_hash": "d32829713704b071b8b05151716009d1",
+    "semantic_hash": ""
+  },
+  "docs/copilot-setup.md": {
+    "mtime": 1775597353.1349826,
+    "ast_hash": "5646aefd61ea621e50a650c4174f3e84",
+    "semantic_hash": ""
+  },
+  "docs/cursor-setup.md": {
+    "mtime": 1775597353.1409254,
+    "ast_hash": "9cb9f9e978642ec09aa52f6d086df1b7",
+    "semantic_hash": ""
+  },
+  "docs/gemini-cli-setup.md": {
+    "mtime": 1775597353.1353555,
+    "ast_hash": "a65ab06be03bc6ce2a1574f7ebd1ceb8",
+    "semantic_hash": ""
+  },
+  "docs/getting-started.md": {
+    "mtime": 1775298994.1799903,
+    "ast_hash": "ccd4d26b891e84f2ccda8f89cd0c9a01",
+    "semantic_hash": ""
+  },
+  "docs/skill-anatomy.md": {
+    "mtime": 1775298994.1801193,
+    "ast_hash": "84532b5032a6439734df63d393370f28",
+    "semantic_hash": ""
+  },
+  "docs/windsurf-setup.md": {
+    "mtime": 1775298994.180186,
+    "ast_hash": "6869e003c3664eb1e41896d009d07576",
+    "semantic_hash": ""
+  },
+  "hooks/SIMPLIFY-IGNORE.md": {
+    "mtime": 1775298994.1802938,
+    "ast_hash": "baffa14bbed4134cf5ec20fbbe00e97d",
+    "semantic_hash": ""
+  },
+  "references/accessibility-checklist.md": {
+    "mtime": 1775298994.1808863,
+    "ast_hash": "1a242acb9cb6a66ab537991b7a50b6ff",
+    "semantic_hash": ""
+  },
+  "references/performance-checklist.md": {
+    "mtime": 1775298994.18101,
+    "ast_hash": "7bfd7ab130851caeb7921554b9d3d89c",
+    "semantic_hash": ""
+  },
+  "references/security-checklist.md": {
+    "mtime": 1775298994.1811268,
+    "ast_hash": "27c36057529c878d108c8f2c8bb45c35",
+    "semantic_hash": ""
+  },
+  "references/testing-patterns.md": {
+    "mtime": 1775298994.1812546,
+    "ast_hash": "ca933cfcd3d44a16911f823da5ac4a78",
+    "semantic_hash": ""
+  },
+  "skills/api-and-interface-design/SKILL.md": {
+    "mtime": 1775298994.18147,
+    "ast_hash": "1e7577a49384c2d16eda0954677d6711",
+    "semantic_hash": ""
+  },
+  "skills/browser-testing-with-devtools/SKILL.md": {
+    "mtime": 1775298994.1816504,
+    "ast_hash": "9caa82cd8aea968fb31e9915f8b4309b",
+    "semantic_hash": ""
+  },
+  "skills/ci-cd-and-automation/SKILL.md": {
+    "mtime": 1775298994.1818454,
+    "ast_hash": "6a3b179662eb6f3b434bb3e95201d45f",
+    "semantic_hash": ""
+  },
+  "skills/code-review-and-quality/SKILL.md": {
+    "mtime": 1775597353.1354873,
+    "ast_hash": "bf58b834fad26bf4347722863e41fb18",
+    "semantic_hash": ""
+  },
+  "skills/code-simplification/SKILL.md": {
+    "mtime": 1775298994.1822507,
+    "ast_hash": "239dbb2a2f3caca0de086f7e0e0ebb03",
+    "semantic_hash": ""
+  },
+  "skills/context-engineering/SKILL.md": {
+    "mtime": 1775298994.1824245,
+    "ast_hash": "51c73a9d507cfdf45bb2fc10742fe147",
+    "semantic_hash": ""
+  },
+  "skills/debugging-and-error-recovery/SKILL.md": {
+    "mtime": 1775298994.1825917,
+    "ast_hash": "73b2ac07982ea71ca4d5d8a038f9fe01",
+    "semantic_hash": ""
+  },
+  "skills/deprecation-and-migration/SKILL.md": {
+    "mtime": 1775298994.1827462,
+    "ast_hash": "7635f1ba9c1b4feb6bac88ed03128d88",
+    "semantic_hash": ""
+  },
+  "skills/documentation-and-adrs/SKILL.md": {
+    "mtime": 1775298994.1829271,
+    "ast_hash": "3fde17c9e49ead84fb2d654dcab79195",
+    "semantic_hash": ""
+  },
+  "skills/frontend-ui-engineering/SKILL.md": {
+    "mtime": 1775597353.1356966,
+    "ast_hash": "8ec88afa72797f6f81d3bc421c4dee9c",
+    "semantic_hash": ""
+  },
+  "skills/git-workflow-and-versioning/SKILL.md": {
+    "mtime": 1775298994.1832974,
+    "ast_hash": "e74279996e43df0a914f0aa83a33a11f",
+    "semantic_hash": ""
+  },
+  "skills/idea-refine/SKILL.md": {
+    "mtime": 1775298994.1834626,
+    "ast_hash": "f81be3f2a2b0811d8ba2940ed854d0ad",
+    "semantic_hash": ""
+  },
+  "skills/idea-refine/examples.md": {
+    "mtime": 1775298994.1835682,
+    "ast_hash": "8e3e911c980f371e695e786d5b22b495",
+    "semantic_hash": ""
+  },
+  "skills/idea-refine/frameworks.md": {
+    "mtime": 1775298994.1837087,
+    "ast_hash": "fa20786abdfa9de40c6886a8d7c958f2",
+    "semantic_hash": ""
+  },
+  "skills/idea-refine/refinement-criteria.md": {
+    "mtime": 1775298994.1838336,
+    "ast_hash": "5ce82e7acc7b4b2b9dcd843fb9dcd1d6",
+    "semantic_hash": ""
+  },
+  "skills/incremental-implementation/SKILL.md": {
+    "mtime": 1775298994.184141,
+    "ast_hash": "78546428e57422cbb9f0b59f422dd5ab",
+    "semantic_hash": ""
+  },
+  "skills/performance-optimization/SKILL.md": {
+    "mtime": 1775597353.1359022,
+    "ast_hash": "8aa6a0f85705020226b195c825d9d17d",
+    "semantic_hash": ""
+  },
+  "skills/planning-and-task-breakdown/SKILL.md": {
+    "mtime": 1775298994.1845107,
+    "ast_hash": "d7f1d651f2c1cf4a656cf416fc3cb7cc",
+    "semantic_hash": ""
+  },
+  "skills/security-and-hardening/SKILL.md": {
+    "mtime": 1775597353.1361086,
+    "ast_hash": "873e578e8cfc153454b3a532193ccbee",
+    "semantic_hash": ""
+  },
+  "skills/shipping-and-launch/SKILL.md": {
+    "mtime": 1775597353.1363854,
+    "ast_hash": "05cdb53d7a6a407418cf5d1c1b715a00",
+    "semantic_hash": ""
+  },
+  "skills/spec-driven-development/SKILL.md": {
+    "mtime": 1775298994.1850338,
+    "ast_hash": "e612f44367a63a6c766d60976e49c1b7",
+    "semantic_hash": ""
+  },
+  "skills/test-driven-development/SKILL.md": {
+    "mtime": 1775597353.136633,
+    "ast_hash": "f677941e71c9baba6faac04eaeb40b61",
+    "semantic_hash": ""
+  },
+  "skills/using-agent-skills/SKILL.md": {
+    "mtime": 1775298994.185379,
+    "ast_hash": "c517dfa69966a99126f40519cb0f8717",
+    "semantic_hash": ""
+  }
+}

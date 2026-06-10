@@ -111,6 +111,7 @@ The `.claude/commands/` directory contains slash commands for Claude Code:
 | `/build auto` | planning-and-task-breakdown → incremental-implementation + test-driven-development (whole plan, one approval) |
 | `/test` | test-driven-development |
 | `/review` | code-review-and-quality |
+| `/pr` | git-workflow-and-versioning |
 | `/ship` | shipping-and-launch |
 
 ## Using References
